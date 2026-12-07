@@ -1,0 +1,1 @@
+/* a simple JS script will be used to send an alert to the user after submitting feeback */

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="./finalProject.css">
+        <title>Home Lab</title>
+    </head>
+
+    <body id="body_container">
+        <nav id="nav_container">
+            <div class="badges">
+                <img src="./images/network_plus_badge.svg" alt="CompTIA Network + Digital Badge">
+            </div>
+            <ul class="buttons_container">
+                 <li class="buttons"><a href="./index.html">Home Page</a></li>
+                <li class="buttons"><a href="./homelab.html">Home Lab</a></li>
+                <li class="buttons"><a href="./gallery.html">Gallery</a></li>
+            </ul>
+            <div>
+                <h2 class="contact"><a href="mailto:contact@joshuawynn.dev">Contact</a></h2>
+            </div>
+        </nav>
+        <header id="header_container">
+            <div class="header_intro_container">
+                <h1 class="header_intro">Home Lab Intro</h1>
+            </div>
+        </header>
+
+        <main id="lab_container">
+            <section id="env_container">
+                <h2 class="env_header">Lab Environment</h2>
+                <div id="env_body_container">
+                    <div class="lab_image"><h3>Image</h3></div>
+                    <div class="lab_current"><h3>Current Environmental Variables</h3></div>
+                    <div class="lab_table"><h3>Table of Equipment</h3></div>
+                </div>
+            </section>
+
+            <section id="projects_container">
+                <h2 class="recent_header">Recent Projects</h2>
+                <div class="recent_body">
+                    <h3 class="project_wrapper">Project 1</h3>
+                    <h3 class="project_wrapper">Project 2</h3>
+                    <h3 class="project_wrapper">Project 3</h3>
+                    <h3 class="project_wrapper">Project 4</h3>
+                    <h3 class="project_wrapper">Project 5</h3>
+                    <h3 class="project_wrapper">Project 6</h3>
+                    <h3 class="project_wrapper">Project 7</h3>
+                </div>
+
+                <h2 class="current_header">Current Projects</h2>
+                <div class="current_body">
+                    <h3 class="project_wrapper">Project 1</h3>
+                    <h3 class="project_wrapper">Project 2</h3>
+                    <h3 class="project_wrapper">Project 3</h3>
+                    <h3 class="project_wrapper">Project 4</h3>
+                    <h3 class="project_wrapper">Project 5</h3>
+                    <h3 class="project_wrapper">Project 6</h3>
+                    <h3 class="project_wrapper">Project 7</h3>
+                </div>
+
+                <h2 class="upcoming_header">Upcoming Projects</h2>
+                <div class="upcoming_body">
+                    <h3 class="project_wrapper">Project 1</h3>
+                    <h3 class="project_wrapper">Project 2</h3>
+                    <h3 class="project_wrapper">Project 3</h3>
+                    <h3 class="project_wrapper">Project 4</h3>
+                    <h3 class="project_wrapper">Project 5</h3>
+                    <h3 class="project_wrapper">Project 6</h3>
+                    <h3 class="project_wrapper">Project 7</h3>
+                </div>
+            </section>
+        </main>
+
+       <footer id="footer_container">
+            <h2 class="contact"><a href="mailto:contact@joshuawynn.dev">Contact</a></h2>
+            <!--<img class="network_plus_badge" src="./images/network_plus_badge.svg">-->
+            <div class="comment_form_container">
+                <form id="comment">
+                    <label for="comment_form">Feedback: </label>
+                    <input type="text" name="comment" id="comment_form" placeholder="Type comment here..."/>
+                    <input type="submit" name="submit" id="submit_button" disabled/>
+                </form>
+            </div>
+        </footer>
+    </body>
+</html>

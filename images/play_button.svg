@@ -1,0 +1,39 @@
+
+<!--
+  Play button
+  Source: https://www.svgrepo.com/svg/209296/play-button/
+  License: SVG Repo License
+  https://www.svgrepo.com/page/licensing/#SVG%20Repo
+-->
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 512 512">
+
+  <!-- Red rounded background -->
+  <path
+    fill="#DB2B42"
+    d="
+      M460.8,68.452
+      H51.2
+      c-28.16,0-51.2,23.04-51.2,51.2
+      v272.696
+      c0,28.16,23.04,51.2,51.2,51.2
+      h409.6
+      c28.16,0,51.2-23.04,51.2-51.2
+      V119.652
+      C512,91.492,488.96,68.452,460.8,68.452
+      Z
+    "
+  />
+
+  <!-- White play symbol -->
+  <polygon
+    fill="#FFFFFF"
+    points="
+      188.44,359.98
+      384.056,255.548
+      188.44,151.108
+    "
+  />
+
+</svg>
