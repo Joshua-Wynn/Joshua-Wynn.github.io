@@ -4,8 +4,15 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
+        <!-- adding external stylesheet -->
         <link rel="stylesheet" href="./finalProject.css">
         <title>Gallery</title>
+        <!-- adding Google fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+        <!-- adding external js script -->
+        <script src="./finalProject.js" defer></script>
     </head>
 
     <body id="body_container">
@@ -18,13 +25,11 @@
                 <li class="buttons"><a href="./homelab.html">Home Lab</a></li>
                 <li class="buttons"><a href="./gallery.html">Gallery</a></li>
             </ul>
-            <div>
-                <h2 class="contact"><a href="mailto:contact@joshuawynn.dev">Contact</a></h2>
-            </div>
+            <div class="header_contact"><a href="mailto:contact@joshuawynn.dev">Contact</a></div>
         </nav>
         <header id="header_container">
-            <div class="header_intro_container">
-                <h1 class="header_intro">Media Gallery Intro</h1>
+            <div class="gallery_intro_container">
+                <h1 class="gallery_intro">Media Gallery</h1>
             </div>
         </header>
 
@@ -54,13 +59,13 @@
         </main>
 
         <footer id="footer_container">
-            <h2 class="contact"><a href="mailto:contact@joshuawynn.dev">Contact</a></h2>
-            <!--<img class="network_plus_badge" src="./images/network_plus_badge.svg">-->
+            <div class="footer_contact"><a href="mailto:contact@joshuawynn.dev">Contact</a></div>
             <div class="comment_form_container">
+                <p id="response"></p>
                 <form id="comment">
                     <label for="comment_form">Feedback: </label>
                     <input type="text" name="comment" id="comment_form" placeholder="Type comment here..."/>
-                    <input type="submit" name="submit" id="submit_button" disabled/>
+                    <input type="submit" name="submit" id="submit_button"/>
                 </form>
             </div>
         </footer>

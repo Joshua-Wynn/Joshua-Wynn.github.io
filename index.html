@@ -4,62 +4,68 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
+        <!-- adding external stylesheet -->
         <link rel="stylesheet" href="./finalProject.css">
         <title>Home Page</title>
+        <!-- adding Google fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+        <!-- adding external js script -->
+        <script src="./finalProject.js" defer></script>
     </head>
 
     <body id="body_container">
         <nav id="nav_container">
             <div class="badges">
-                <img src="./images/network_plus_badge.svg" alt="CompTIA Network + Digital Badge">
+                <img src="./images/network_plus_badge.svg" alt="CompTIA Network+ Digital Badge">
             </div>
             <ul class="buttons_container">
                  <li class="buttons"><a href="./index.html">Home Page</a></li>
                 <li class="buttons"><a href="./homelab.html">Home Lab</a></li>
                 <li class="buttons"><a href="./gallery.html">Gallery</a></li>
             </ul>
-            <div>
-                <h2 class="contact"><a href="mailto:contact@joshuawynn.dev">Contact</a></h2>
-            </div>
+            <div class="header_contact"><a href="mailto:contact@joshuawynn.dev">Contact</a></div>
         </nav>
+
         <header id="header_container">
-            <div class="header_intro_container">
-                <h1 class="header_intro">Home Page Intro</h1>
+            <div class="home_intro_container">
+                <h1 class="home_intro">Welcome Message</h1>
             </div>
         </header>
 
         <main>
-            <article id="article_container">
-                <h2 class="one">Intro</h2>
+            <section id="home_main_container">
+                <h2 class="home_main_about">Intro</h2>
                 <section class="about">
                     <h3>About Me</h3>
                 </section>
 
-                <h2 class="two">Academic</h2>
+                <h2 class="home_main_academic">Academic</h2>
                 <section class="academic_experience">
                     <h3>Academic Experience</h3>
                 </section>
 
-                <h2 class="three">Professional</h2>
+                <h2 class="home_main_professional">Professional</h2>
                 <section class="professional_experience">
                     <h3>Professional Experience</h3>
                 </section>
 
-                <h2 class="four">Certifications</h2>
+                <h2 class="home_main_certifications">Certifications</h2>
                 <section class="certifications">
                     <h3>Certifications</h3>
                 </section>
-            </article>
+            </section>
         </main>
 
         <footer id="footer_container">
-            <h2 class="contact"><a href="mailto:contact@joshuawynn.dev">Contact</a></h2>
-            <!--<img class="network_plus_badge" src="./images/network_plus_badge.svg">-->
+            <div class="footer_contact"><a href="mailto:contact@joshuawynn.dev">Contact</a></div>
             <div class="comment_form_container">
+                <p id="response"></p>
                 <form id="comment">
                     <label for="comment_form">Feedback: </label>
                     <input type="text" name="comment" id="comment_form" placeholder="Type comment here..."/>
-                    <input type="submit" name="submit" id="submit_button" disabled/>
+                    <input type="submit" name="submit" id="submit_button"/>
                 </form>
             </div>
         </footer>
