@@ -46,7 +46,7 @@ h1, h2, h3 {font-family: "Manrope", sans-serif;}
     grid-template-rows: auto;
     justify-content: space-between;
     align-items: center;
-    border: solid #2B3233 1px;
+    border-bottom: solid #2B3233 1px;
 }
 .buttons_container{
     display: flex;
@@ -339,7 +339,7 @@ h1, h2, h3 {font-family: "Manrope", sans-serif;}
     column-gap: 50px;
     margin: 0;
     background-color: #000;
-    border: solid #2B3233 1px;
+    border-top: solid #2B3233 1px;
     padding: 33px;
     font-size: 1.25rem;
     width: 100%;
