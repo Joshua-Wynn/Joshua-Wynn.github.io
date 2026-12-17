@@ -129,9 +129,8 @@ h1, h2, h3 {font-family: "Manrope", sans-serif;}
 #home_main_container{
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    grid-template-rows: auto 1fr;
+    grid-template-rows: 1fr;
     grid-template-areas:
-        "about_h2 academic_h2 professional_h2 certifications_h2"
         "about academic professional certifications"
     ;
     column-gap: 50px;
@@ -140,17 +139,6 @@ h1, h2, h3 {font-family: "Manrope", sans-serif;}
     width: 100%
 }
 /* building home page - main about me container */
-#about_h2{
-    background-color: #2B3233;
-    border: solid #207E85 3px;
-    border-radius: 15px;
-    grid-area: about_h2;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-shadow: 2px 2px 4px #2B3233;
-    padding: 1rem;
-}
 .about{
     background-color: #2B3233;
     border: solid #207E85 3px;
@@ -160,15 +148,15 @@ h1, h2, h3 {font-family: "Manrope", sans-serif;}
     grid-template-columns: 1fr;
     grid-template-rows: auto 1fr;
     grid-template-areas: 
-        "about_h3"
+        "about_h2"
         "about_p"
     ;
     justify-content: center;
     align-items: center;
     height: 100%;
 }
-.about_h3{
-    grid-area: about_h3;
+.about_h2{
+    grid-area: about_h2;
     background-color: #244F52;
     border: solid #2B3233 1px;
     border-top-left-radius: 15px;
@@ -189,17 +177,6 @@ h1, h2, h3 {font-family: "Manrope", sans-serif;}
     height: 100%;
 }
 /* building home page - main academic experience container */
-#academic_h2{
-    background-color: #2B3233;
-    border: solid #207E85 3px;
-    border-radius: 15px;
-    grid-area: academic_h2;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-shadow: 2px 2px 4px #2B3233;
-    padding: 1rem;
-}
 .academic{
     background-color: #2B3233;
     border: solid #207E85 3px;
@@ -209,15 +186,15 @@ h1, h2, h3 {font-family: "Manrope", sans-serif;}
     grid-template-columns: 1fr;
     grid-template-rows: auto 1fr;
     grid-template-areas: 
-        "academic_h3"
+        "academic_h2"
         "academic_body"
     ;
     justify-content: center;
     align-items: center;
     height: 100%;
 }
-.academic_h3{
-    grid-area: academic_h3;
+.academic_h2{
+    grid-area: academic_h2;
     background-color: #244F52;
     border: solid #2B3233 1px;
     border-top-left-radius: 15px;
@@ -251,17 +228,6 @@ h1, h2, h3 {font-family: "Manrope", sans-serif;}
     margin-top: 2rem;
 }
 /* building home page - main professional experience container */
-#professional_h2{
-    background-color: #2B3233;
-    border: solid #207E85 3px;
-    border-radius: 15px;
-    grid-area: professional_h2;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-shadow: 2px 2px 4px #2B3233;
-    padding: 1rem;
-}
 .professional{
     background-color: #2B3233;
     border: solid #207E85 3px;
@@ -271,7 +237,7 @@ h1, h2, h3 {font-family: "Manrope", sans-serif;}
     grid-template-columns: 1fr;
     grid-template-rows: auto 1fr;
     grid-template-areas: 
-        "professional_h3"
+        "professional_h2"
         "professional_body"
     ;
     justify-content: center;
@@ -280,8 +246,8 @@ h1, h2, h3 {font-family: "Manrope", sans-serif;}
     height: auto;
 
 }
-.professional_h3{
-    grid-area: professional_h3;
+.professional_h2{
+    grid-area: professional_h2;
     background-color: #244F52;
     border: solid #2B3233 1px;
     border-top-left-radius: 15px;
@@ -315,17 +281,6 @@ h1, h2, h3 {font-family: "Manrope", sans-serif;}
     margin-top: 2rem;
 }
 /* building home page - main certifications container */
-#certifications_h2{
-    background-color: #2B3233;
-    border: solid #207E85 3px;
-    border-radius: 15px;
-    grid-area: certifications_h2;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-shadow: 2px 2px 4px #2B3233;
-    padding: 1rem;
-}
 .certifications{
     background-color: #2B3233;
     border: solid #207E85 3px;
@@ -335,15 +290,15 @@ h1, h2, h3 {font-family: "Manrope", sans-serif;}
     grid-template-columns: 1fr;
     grid-template-rows: auto 1fr;
     grid-template-areas: 
-        "certifications_h3"
+        "certifications_h2"
         "certifications_body"
     ;
     justify-content: center;
     align-items: center;
     height: 100%;
 }
-.certifications_h3{
-    grid-area: certifications_h3;
+.certifications_h2{
+    grid-area: certifications_h2;
     background-color: #244F52;
     border: solid #2B3233 1px;
     border-top-left-radius: 15px;
@@ -546,6 +501,7 @@ a:focus-visible, input:focus-visible, button:focus-visible{
     margin-bottom: 4rem;
     min-width: 0;
     max-width: 100%;
+    overflow-x: auto;
 }
 .recent_table{
     margin: 5px;
@@ -553,18 +509,19 @@ a:focus-visible, input:focus-visible, button:focus-visible{
     border-collapse: collapse;
     border-spacing: 20px 0;
     border: solid #000 1px;
-    table-layout: fixed;
+    table-layout: auto;
     width: 100%;
-    min-width: 0;
+    min-width: 250px;
     max-width: 100%;
 }
 thead{
     background-color: #244F52;
 }
 th, td{
-    padding: 15px 20px;
+    padding: .5rem .25rem;
     border: solid #000 1px;
-    min-width: 100%;
+    overflow-wrap: normal;
+    word-break: normal;
 }
 tbody{
     padding: 15px 20px;
@@ -598,6 +555,7 @@ tr td{
     margin-bottom: 4rem;
     min-width: 0;
     max-width: 100%;
+    overflow-x: auto;
 }
 .current_table{
     margin: 5px;
@@ -605,9 +563,9 @@ tr td{
     border-collapse: collapse;
     border-spacing: 20px 0;
     border: solid #000 1px;
-    table-layout: fixed;
+    table-layout: auto;
     width: 100%;
-    min-width: 0;
+    min-width: 250px;
     max-width: 100%;
 }
 .upcoming_header{
@@ -635,6 +593,7 @@ tr td{
     margin-bottom: 4rem;
     min-width: 0;
     max-width: 100%;
+    overflow-x: auto;
 }
 .upcoming_table{
     margin: 5px;
@@ -642,9 +601,9 @@ tr td{
     border-collapse: collapse;
     border-spacing: 20px 0;
     border: solid #000 1px;
-    table-layout: fixed;
+    table-layout: auto;
     width: 100%;
-    min-width: 0;
+    min-width: 250px;
     max-width: 100%;
 }
 /* building gallery page - body layout */
@@ -983,6 +942,10 @@ tr td{
         justify-content: space-between;
         gap: 5px;
     }
+    .recent_body, .current_body, .upcoming_body{
+        margin: 10px;
+        padding: 5px;
+    }
 }
 
 /* 392px */
@@ -1040,17 +1003,56 @@ tr td{
     }
 }
 /* Keep the gallery and feedback form within narrow screens. */
-#gallery_body_container { grid-template-columns: minmax(0, 1fr); }
-#comment { flex-wrap: wrap; gap: .5rem; }
-#comment_form { min-width: 0; max-width: 100%; }
+#gallery_body_container { 
+    grid-template-columns: minmax(0, 1fr); 
+}
+#comment { 
+    flex-wrap: wrap; gap: .5rem; 
+}
+#comment_form { 
+    min-width: 0; max-width: 100%; 
+}
 figure a:visited, .caption { color: #08AAB7; }
 
 @media (max-width: 750px) {
-    body, .buttons, .header_contact, #footer_container, .caption { font-size: 1rem; }
-    #nav_container { grid-template-columns: 1fr; padding: .5rem; justify-items: center; }
-    .buttons_container { flex-wrap: wrap; gap: .5rem; margin: 0; }
-    #footer_container { flex-direction: column; padding: .5rem; gap: 1rem; }
-    #gallery_container { grid-template-columns: minmax(0, 1fr); grid-template-rows: repeat(4, auto); }
-    th, td { padding: .5rem .25rem; overflow-wrap: anywhere; }
-    #gallery_header_container, #home_header_container, #lab_header_container { padding: 1rem; }
+    body, .buttons, .header_contact, #footer_container, .caption { 
+        font-size: 1rem; 
+    }
+    #nav_container { 
+        grid-template-columns: 1fr; padding: .5rem; justify-items: center; 
+    }
+    .buttons_container { 
+        flex-wrap: wrap; gap: .5rem; margin: 0; 
+    }
+    #footer_container { 
+        flex-direction: column; padding: .5rem; gap: 1rem; 
+    }
+    #gallery_container { 
+        grid-template-columns: minmax(0, 1fr); grid-template-rows: repeat(4, auto); 
+    }
+    th, td { 
+        padding: .5rem .25rem;
+    }
+    #gallery_header_container, #home_header_container, #lab_header_container { 
+        padding: 1rem; 
+    }
+}
+
+@media (max-width: 480px) {
+    #projects_container > div {
+        display: block;
+        margin-inline: 8px;
+        padding-inline: 4px;
+        overflow-x: auto;
+    }
+
+    #projects_container table {
+        min-width: 0;
+        margin: 0;
+    }
+
+    #projects_container :is(th, td) {
+        min-width: 0;
+        overflow-wrap: normal;
+    }
 }
