@@ -2,7 +2,7 @@
 
 /* assign a const to the form element */
 const acknowledge = document.querySelector("#comment");
-/* attach an event listener to submit button and pass to function */
+/* attach an event listener to submit event and pass to function */
 acknowledge.addEventListener("submit", feedbackAck);
 /* assign a const to an empty string that will display the response message*/
 const response = document.querySelector("#response");

@@ -1,71 +1,127 @@
+<!-- doctype declaration -->
 <!DOCTYPE html>
-
+<!-- setting page language -->
 <html lang="en">
     <head>
+        <!-- character set-->
         <meta charset="UTF-8">
+        <!-- viewport meta element -->
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <!-- adding external stylesheet -->
+        <!-- external stylesheet -->
         <link rel="stylesheet" href="./finalProject.css">
+        <!-- unique title -->
         <title>Gallery</title>
-        <!-- adding Google fonts -->
+        <!-- Google fonts -->
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&display=swap" rel="stylesheet">
-        <!-- adding external js script -->
+        <!-- external js script -->
         <script src="./finalProject.js" defer></script>
     </head>
 
-    <body id="body_container">
-       <nav id="nav_container">
+    <body id="gallery_body_container">
+        <!-- site wide uniform nav containing badges section, site links and contact button (linked to domain email, which is currently not fully configured, but I didn't want to include my private email in a public facing site -->
+        <nav id="nav_container">
+            <!-- section for displaying certification badges in nav (currently only one on the left, but will eventually host 2-4 of the most prominent badges, symmetrically displayed around the site links container, with a custom logo to the far left and the contact button to the far rght) -->
             <div class="badges">
-                <img src="./images/network_plus_badge.svg" alt="CompTIA Network + Digital Badge">
+                <img src="./images/network_plus_badge.svg" alt="CompTIA Network+ Digital Badge">
             </div>
+            <!-- container for site links, which will be centered in nav  -->
             <ul class="buttons_container">
-                 <li class="buttons"><a href="./index.html">Home Page</a></li>
+                <li class="buttons"><a href="./index.html">Home Page</a></li>
                 <li class="buttons"><a href="./homelab.html">Home Lab</a></li>
                 <li class="buttons"><a href="./gallery.html">Gallery</a></li>
             </ul>
-            <div class="header_contact"><a href="mailto:contact@joshuawynn.dev">Contact</a></div>
+            <!-- contact button for right side of nav - fills empty space and provides secondary access to contact link, but eventually likely to be moved to accomodate more badges-->
+            <div class="header_contact"><a href="mailto:jwynnmi@gmail.com">Contact</a></div>
         </nav>
-        <header id="header_container">
+
+        <!-- container to display the opening headline -->
+        <header id="gallery_header_container">
             <div class="gallery_intro_container">
                 <h1 class="gallery_intro">Media Gallery</h1>
             </div>
         </header>
 
-        <main id="gallery_container">
-            <h2 class="videos_header">Videos</h2>
-            <div id="media_container">
-                <h3 class="boxes"><a>Placeholder 1</a></h3>
-                <h3 class="boxes"><a>Placeholder 2</a></h3>
-                <h3 class="boxes"><a>Placeholder 3</a></h3>
-                <h3 class="boxes"><a>Placeholder 4</a></h3>
-                <h3 class="boxes"><a>Placeholder 5</a></h3>
-                <h3 class="boxes"><a>Placeholder 6</a></h3>
-                <h3 class="boxes"><a>Placeholder 7</a></h3>
-                <h3 class="boxes"><a>Placeholder 8</a></h3>
-            </div>
-            <h2 class="images_header">Images</h2>
-            <div id="media_container">
-                <h3 class="boxes"><a>Placeholder 1</a></h3>
-                <h3 class="boxes"><a>Placeholder 2</a></h3>
-                <h3 class="boxes"><a>Placeholder 3</a></h3>
-                <h3 class="boxes"><a>Placeholder 4</a></h3>
-                <h3 class="boxes"><a>Placeholder 5</a></h3>
-                <h3 class="boxes"><a>Placeholder 6</a></h3>
-                <h3 class="boxes"><a>Placeholder 7</a></h3>
-                <h3 class="boxes"><a>Placeholder 8</a></h3>
-            </div>
+        <!-- container for main content -->
+        <main id="gallery_main_container">
+            <!-- gallery container -->
+            <section id="gallery_container">
+                <!-- videos header -->
+                <h2 class="videos_header">Videos</h2>
+                <!-- videos container - this container will hold thumbnail style cards linked externally to a unique YouTube video for each project. * Thumbnails sourced from ChatGPT * -->
+                <div id="videos_container">
+                    <!-- video "boxes" to hold thumbnail and caption for each project. I currently linked them to a single external placeholder video just to demonstrate the long term planned design and functionality, but eventually each project will point to its own unique YouTube demo -->
+                    <figure class="video_boxes">
+                        <a href="https://youtu.be/HdI1AdLtOT4"><img class="videos" src="./images/wazuh_siem_deployment.png" alt="Wazuh SIEM Deployment"></a>
+                        <figcaption class="caption"><a href="https://youtu.be/HdI1AdLtOT4">Wazuh Deployment</a></figcaption>
+                    </figure>
+                    <figure class="video_boxes">
+                        <a href="https://youtu.be/HdI1AdLtOT4"><img class="videos" src="./images/suricata.png" alt="Suricata Traffic Monitoring"></a>
+                        <figcaption class="caption"><a href="https://youtu.be/HdI1AdLtOT4">Suricata Deployment</a></figcaption>
+                    </figure>
+                    <figure class="video_boxes">
+                        <a href="https://youtu.be/HdI1AdLtOT4"><img class="videos" src="./images/vlan_segmentation.png" alt="VLAN Segmentation"></a>
+                        <figcaption class="caption"><a href="https://youtu.be/HdI1AdLtOT4">VLAN Segmentation</a></figcaption>
+                    </figure>
+                    <figure class="video_boxes">
+                        <a href="https://youtu.be/HdI1AdLtOT4"><img class="videos" src="./images/wireguard_policy_routing.png" alt="WireGuard Policy Routing"></a>
+                        <figcaption class="caption"><a href="https://youtu.be/HdI1AdLtOT4">WireGuard Routing</a></figcaption>
+                    </figure>
+                    <figure class="video_boxes">
+                        <a href="https://youtu.be/HdI1AdLtOT4"><img class="videos" src="./images/hyper-v.png" alt="Hyper-V Virtual Lab"></a>
+                        <figcaption class="caption"><a href="https://youtu.be/HdI1AdLtOT4">Hyper-V Lab</a></figcaption>
+                    </figure>
+                    <figure class="video_boxes">
+                        <a href="https://youtu.be/HdI1AdLtOT4"><img class="videos" src="./images/ubuntu_server_automation.png" alt="Ubuntu Server Automation"></a>
+                        <figcaption class="caption"><a href="https://youtu.be/HdI1AdLtOT4">Ubuntu Automation</a></figcaption>
+                    </figure>
+                </div>
+            
+                <!-- images header -->
+                <h2 class="images_header">Images</h2>
+                <!-- images container - will hold images from various projects and be linked back to the dedicated page for that specific project, after they have been created. Currently filled with images of some home lab virtual equipment and tools -->
+                <div id="images_container">
+                    <!-- figure boxes - containers for image boxes and captions -->
+                    <figure class="image_boxes">
+                        <a><img class="images" src="./images/kali.png" alt="Kali Linux Virtual Machine Desktop"></a>
+                        <figcaption class="caption">Kali VM</figcaption>
+                    </figure>
+                    <figure class="image_boxes">
+                        <a><img class="images" src="./images/cyber_ops.png" alt="Cisco CyberOps Virtual Machine Desktop"></a>
+                        <figcaption class="caption">CyberOps VM</figcaption>
+                    </figure>
+                    <figure class="image_boxes">
+                        <a><img class="images" src="./images/talos.png" alt="Cisco Talos Threat Intelligence Home Page"></a>
+                        <figcaption class="caption">Cisco Talos</figcaption>
+                    </figure>
+                    <figure class="image_boxes">
+                        <a><img class="images" src="./images/virus_total.png" alt="VirusTotal Home Page"></a>
+                        <figcaption class="caption">VirusTotal</figcaption>
+                    </figure>
+                    <figure class="image_boxes">
+                        <a><img class="images" src="./images/mint.png" alt="Linux Mint Virtual Machine Desktop"></a>
+                        <figcaption class="caption">Mint VM</figcaption>
+                    </figure>
+                    <figure class="image_boxes">
+                        <a><img class="images" src="./images/windows_11_pro.png" alt="Windows 11 Pro Virtual Machine Desktop"></a>
+                        <figcaption class="caption">Windows 11 Pro VM</figcaption>
+                    </figure>
+                </div>
+            </section>
         </main>
 
+        <!-- site-wide uniform footer section containing feedback form and a contact button linked to domain email (code functions properly, but email for this domain is pending) -->
         <footer id="footer_container">
-            <div class="footer_contact"><a href="mailto:contact@joshuawynn.dev">Contact</a></div>
+            <!-- footer contact button -->
+            <div class="footer_contact"><a href="mailto:jwynnmi@gmail.com">Contact</a></div>
+            <!-- footer feedback form -->
             <div class="comment_form_container">
-                <p id="response"></p>
+                <p id="response" role="status"></p>
                 <form id="comment">
-                    <label for="comment_form">Feedback: </label>
-                    <input type="text" name="comment" id="comment_form" placeholder="Type comment here..."/>
-                    <input type="submit" name="submit" id="submit_button"/>
+                    <label for="comment_form">Feedback: (required)</label>
+                    <input type="text" name="comment" id="comment_form" required placeholder="Type comment here...">
+                    <input type="submit" name="submit" id="submit_button" value="Submit Feedback">
                 </form>
             </div>
         </footer>

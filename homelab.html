@@ -1,210 +1,184 @@
+<!-- doctype declaration -->
 <!DOCTYPE html>
-
+<!-- setting page language -->
 <html lang="en">
     <head>
+        <!-- character set-->
         <meta charset="UTF-8">
+        <!-- viewport meta element -->
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <!-- adding external stylesheet -->
+        <!-- external stylesheet -->
         <link rel="stylesheet" href="./finalProject.css">
+        <!-- unique title -->
         <title>Lab</title>
-        <!-- adding Google fonts -->
+        <!-- Google fonts -->
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&display=swap" rel="stylesheet">
-        <!-- adding external js script -->
+        <!-- external js script -->
         <script src="./finalProject.js" defer></script>
     </head>
 
-    <body id="body_container">
+    <!-- building body layout -->
+    <body id="lab_body_container">
+        <!-- site wide uniform nav containing badges section, site links and contact button (linked to domain email, which is currently not fully configured, but I didn't want to include my private email in a public facing site -->
         <nav id="nav_container">
+            <!-- section for displaying certification badges in nav (currently only one on the left, but will eventually host 2-4 of the most prominent badges, symmetrically displayed around the site links container) -->
             <div class="badges">
-                <img src="./images/network_plus_badge.svg" alt="CompTIA Network + Digital Badge">
+                <img src="./images/network_plus_badge.svg" alt="CompTIA Network+ Digital Badge">
             </div>
+            <!-- container for site links, which will be centered in nav  -->
             <ul class="buttons_container">
-                 <li class="buttons"><a href="./index.html">Home Page</a></li>
+                <li class="buttons"><a href="./index.html">Home Page</a></li>
                 <li class="buttons"><a href="./homelab.html">Home Lab</a></li>
                 <li class="buttons"><a href="./gallery.html">Gallery</a></li>
             </ul>
-            <div class="header_contact"><a href="mailto:contact@joshuawynn.dev">Contact</a></div>
+            <!-- contact button for right side of nav - fills empty space and provides secondary access to contact link, but eventually likely to be moved to accomodate more badges-->
+            <div class="header_contact"><a href="mailto:jwynnmi@gmail.com">Contact</a></div>
         </nav>
-        <header id="header_container">
-            <div class="lab_intro_container">
+
+        <!-- container to display the opening headline -->
+        <header id="lab_header_container">
+            <div class="lab_headline_container">
                 <h1 class="lab_intro">Home Lab</h1>
             </div>
         </header>
 
-        <main id="lab_container">
-            <!-- each project name will be a hyperlink to a unique page dedicated to that specific project -->
+        <!-- container for main content -->
+        <main id="lab_main_container">
+            <!-- projects container - Long term each project name will be a hyperlink to a unique page dedicated to that specific project, but I temporarily excluded placeholder href values to avoid leaving broken links in the final project -->
             <section id="projects_container">
+                <!-- recent projects header -->
                 <h2 class="recent_header">Recent Projects</h2>
+                <!-- recent projects body -->
                 <div class="recent_body">
-                    <table class="recent_table" border="1" style="width: 100%">
+                    <!-- recent projects table -->
+                    <table class="recent_table">
                         <thead>
-                            <th align="center">Project Name</th>
-                            <th align="center">Topic</th>
+                            <tr>
+                                <th scope="col">Project Name</th>
+                                <th scope="col">Topic</th>
+                            </tr>
                         </thead>
 
                         <tbody>
-                            <tr align="center">
-                                <td width="100px">Project 1</td>
-                                <td width="100px">Networking</td>
+                            <tr>
+                                <td>Wazuh SIEM Deployment</td>
+                                <td>Cybersecurity</td>
                             </tr>
-                            <tr align="center">
-                                <td width="100px">Project 2</td>
-                                <td width="100px">Cybersecurity</td>
+                            <tr>
+                                <td>Suricata Deployment</td>
+                                <td>Cybersecurity</td>
                             </tr>
-                            <tr align="center">
-                                <td width="100px">Project 3</td>
-                                <td width="100px">AI</td>
+                            <tr>
+                                <td>VLAN Segmentation</td>
+                                <td>Networking</td>
                             </tr>
-                            <tr align="center">
-                                <td width="100px">Project 4</td>
-                                <td width="100px">Topic</td>
+                            <tr>
+                                <td>WireGuard Policy Routing</td>
+                                <td>Networking</td>
                             </tr>
-                            <tr align="center">
-                                <td width="100px">Project 5</td>
-                                <td width="100px">Topic</td>
+                            <tr>
+                                <td>IoT Segmentation</td>
+                                <td>Networking</td>
                             </tr>
-                            <tr align="center">
-                                <td width="100px">Project 6</td>
-                                <td width="100px">Topic</td>
+                            <tr>
+                                <td>Hyper-V Lab</td>
+                                <td>Virtualization</td>
                             </tr>
-                            <tr align="center">
-                                <td width="100px">Project 7</td>
-                                <td width="100px">Topic</td>
+                            <tr>
+                                <td>ProxMox Deployment</td>
+                                <td>Infrastructure</td>
                             </tr>
-                            <tr align="center">
-                                <td width="100px">Project 8</td>
-                                <td width="100px">Topic</td>
+                            <tr>
+                                <td>PowerShell Scripting</td>
+                                <td>Automation</td>
                             </tr>
-                            <tr align="center">
-                                <td width="100px">Project 9</td>
-                                <td width="100px">Topic</td>
-                            </tr>
-                            <tr align="center">
-                                <td width="100px">Project 10</td>
-                                <td width="100px">Topic</td>
-                            </tr>
-                        <tbody>
+                        </tbody>
                     </table>
                 </div>
 
+                <!-- current projects header -->
                 <h2 class="current_header">Current Projects</h2>
+                <!-- current projects body -->
                 <div class="current_body">
-                    <table class="current_table" border="1" style="width: 100%">
+                    <!-- current projects table -->
+                    <table class="current_table">
                         <thead>
-                            <th align="center">Project Name</th>
-                            <th align="center">Topic</th>
+                            <tr>
+                                <th scope="col">Project Name</th>
+                                <th scope="col">Topic</th>
+                            </tr>
                         </thead>
 
                         <tbody>
-                            <tr align="center">
-                                <td width="100px">Project 1</td>
-                                <td width="100px">Topic</td>
+                            <tr>
+                                <td>Wazuh Agent Maintenance</td>
+                                <td>Cybersecurity</td>
                             </tr>
-                            <tr align="center">
-                                <td width="100px">Project 2</td>
-                                <td width="100px">Topic</td>
+                            <tr>
+                                <td>Domain Email Configuration</td>
+                                <td>Infrastructure</td>
                             </tr>
-                            <tr align="center">
-                                <td width="100px">Project 3</td>
-                                <td width="100px">Topic</td>
+                            <tr>
+                                <td>Portfolio Security Review</td>
+                                <td>Cybersecurity</td>
                             </tr>
-                            <tr align="center">
-                                <td width="100px">Project 4</td>
-                                <td width="100px">Topic</td>
+                            <tr>
+                                <td>WireGuard Troubleshooting</td>
+                                <td>Networking</td>
                             </tr>
-                            <tr align="center">
-                                <td width="100px">Project 5</td>
-                                <td width="100px">Topic</td>
-                            </tr>
-                            <tr align="center">
-                                <td width="100px">Project 6</td>
-                                <td width="100px">Topic</td>
-                            </tr>
-                            <tr align="center">
-                                <td width="100px">Project 7</td>
-                                <td width="100px">Topic</td>
-                            </tr>
-                            <tr align="center">
-                                <td width="100px">Project 8</td>
-                                <td width="100px">Topic</td>
-                            </tr>
-                            <tr align="center">
-                                <td width="100px">Project 9</td>
-                                <td width="100px">Topic</td>
-                            </tr>
-                            <tr align="center">
-                                <td width="100px">Project 10</td>
-                                <td width="100px">Topic</td>
-                            </tr>
-                        <tbody>
+                        </tbody>
                     </table>
                 </div>
 
+                <!-- upcoming projects header -->
                 <h2 class="upcoming_header">Upcoming Projects</h2>
+                <!-- upcoming projects body -->
                 <div class="upcoming_body">
-                    <table class="upcoming_table" border="1" style="width: 100%">
+                    <!-- upcoming projects table -->
+                    <table class="upcoming_table">
                         <thead>
-                            <th align="center">Project Name</th>
-                            <th align="center">Topic</th>
+                            <tr>
+                                <th scope="col">Project Name</th>
+                                <th scope="col">Topic</th>
+                            </tr>
                         </thead>
 
                         <tbody>
-                            <tr align="center">
-                                <td width="100px">Project 1</td>
-                                <td width="100px">Topic</td>
+                           <tr>
+                                <td>Ansible Security Baseline</td>
+                                <td>Automation</td>
                             </tr>
-                            <tr align="center">
-                                <td width="100px">Project 2</td>
-                                <td width="100px">Topic</td>
+                            <tr>
+                                <td>IPv6 Security Audit</td>
+                                <td>Networking</td>
                             </tr>
-                            <tr align="center">
-                                <td width="100px">Project 3</td>
-                                <td width="100px">Topic</td>
+                            <tr>
+                                <td>Ubuntu Server Provisioning</td>
+                                <td>Automation</td>
                             </tr>
-                            <tr align="center">
-                                <td width="100px">Project 4</td>
-                                <td width="100px">Topic</td>
+                            <tr>
+                                <td>HostUpdateWatch Improvements</td>
+                                <td>Automation</td>
                             </tr>
-                            <tr align="center">
-                                <td width="100px">Project 5</td>
-                                <td width="100px">Topic</td>
-                            </tr>
-                            <tr align="center">
-                                <td width="100px">Project 6</td>
-                                <td width="100px">Topic</td>
-                            </tr>
-                            <tr align="center">
-                                <td width="100px">Project 7</td>
-                                <td width="100px">Topic</td>
-                            </tr>
-                            <tr align="center">
-                                <td width="100px">Project 8</td>
-                                <td width="100px">Topic</td>
-                            </tr>
-                            <tr align="center">
-                                <td width="100px">Project 9</td>
-                                <td width="100px">Topic</td>
-                            </tr>
-                            <tr align="center">
-                                <td width="100px">Project 10</td>
-                                <td width="100px">Topic</td>
-                            </tr>
-                        <tbody>
+                        </tbody>
                     </table>
                 </div>
             </section>
         </main>
 
-       <footer id="footer_container">
-            <div class="footer_contact"><a href="mailto:contact@joshuawynn.dev">Contact</a></div>
+        <!-- site-wide uniform footer section containing feedback form and a contact button linked to domain email (code functions properly, but email for this domain is pending) -->
+        <footer id="footer_container">
+            <!-- footer contact button -->
+            <div class="footer_contact"><a href="mailto:jwynnmi@gmail.com">Contact</a></div>
+            <!-- footer feedback form -->
             <div class="comment_form_container">
-                <p id="response"></p>
+                <p id="response" role="status"></p>
                 <form id="comment">
-                    <label for="comment_form">Feedback: </label>
-                    <input type="text" name="comment" id="comment_form" placeholder="Type comment here..."/>
-                    <input type="submit" name="submit" id="submit_button"/>
+                    <label for="comment_form">Feedback: (required)</label>
+                    <input type="text" name="comment" id="comment_form" required placeholder="Type comment here...">
+                    <input type="submit" name="submit" id="submit_button" value="Submit Feedback">
                 </form>
             </div>
         </footer>

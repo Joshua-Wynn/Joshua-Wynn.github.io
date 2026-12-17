@@ -1,71 +1,102 @@
+<!-- doctype declaration -->
 <!DOCTYPE html>
-
+<!-- setting page language -->
 <html lang="en">
     <head>
+        <!-- character set-->
         <meta charset="UTF-8">
+        <!-- viewport meta element -->
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <!-- adding external stylesheet -->
+        <!-- external stylesheet -->
         <link rel="stylesheet" href="./finalProject.css">
+        <!-- unique title -->
         <title>Home Page</title>
-        <!-- adding Google fonts -->
+        <!-- Google fonts -->
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&display=swap" rel="stylesheet">
-        <!-- adding external js script -->
+        <!-- external js script -->
         <script src="./finalProject.js" defer></script>
     </head>
 
-    <body id="body_container">
+    <!-- building body layout -->
+    <body id="home_body_container">
+        <!-- site wide uniform nav containing badges section, site links and contact button (linked to domain email, which is currently not fully configured, but I didn't want to include my private email in a public facing site -->
         <nav id="nav_container">
+            <!-- section for displaying certification badges in nav (currently only one on the left, but will eventually host 2-4 of the most prominent badges, symmetrically displayed around the site links container) -->
             <div class="badges">
                 <img src="./images/network_plus_badge.svg" alt="CompTIA Network+ Digital Badge">
             </div>
+            <!-- container for site links, which will be centered in nav  -->
             <ul class="buttons_container">
-                 <li class="buttons"><a href="./index.html">Home Page</a></li>
+                <li class="buttons"><a href="./index.html">Home Page</a></li>
                 <li class="buttons"><a href="./homelab.html">Home Lab</a></li>
                 <li class="buttons"><a href="./gallery.html">Gallery</a></li>
             </ul>
-            <div class="header_contact"><a href="mailto:contact@joshuawynn.dev">Contact</a></div>
+            <!-- contact button for right side of nav - fills empty space and provides secondary access to contact link, but eventually likely to be moved to accomodate more badges-->
+            <div class="header_contact"><a href="mailto:jwynnmi@gmail.com">Contact</a></div>
         </nav>
 
-        <header id="header_container">
-            <div class="home_intro_container">
-                <h1 class="home_intro">Welcome Message</h1>
+        <!-- container to display the opening headline -->
+        <header id="home_header_container">
+            <div class="home_headline_container">
+                <h1 class="home_headline_h1">Joshua Wynn</h1>
+                <h2 class="home_headline_h2">IT Infrastructure & Cybersecurity</h2>
             </div>
         </header>
 
-        <main>
-            <section id="home_main_container">
-                <h2 class="home_main_about">Intro</h2>
-                <section class="about">
-                    <h3>About Me</h3>
-                </section>
+        <!-- container for main content -->
+        <main id="home_main_container">
+            <!-- about me header -->
+            <h2 id="about_h2">About Me</h2>
+            <!-- about me body -->
+            <section class="about">
+                <h3 class="about_h3">About Me</h3>
+                <p class="about_p">Passionate tech enthusiast with interests in networking, cybersecurity, AI, automation, coding, and more. When I'm not working or studying, you can typically find me in my home lab working on a variety of projects related to these topics. This is the first implementation of this site, and it's still under construction, but here you can find some useful information about me, my academic & professional experience, as well as active certifications. If you want to see some of the projects I'm working on, hop on over to the home lab page (link at the top) and explore what I'm up to at the moment. Thanks for visiting!</p>
+             </section>
 
-                <h2 class="home_main_academic">Academic</h2>
-                <section class="academic_experience">
-                    <h3>Academic Experience</h3>
-                </section>
+            <!-- academic header -->
+            <h2 id="academic_h2">Education</h2>
+            <!-- academic body -->
+            <section class="academic">
+                <h3 class="academic_h3">Academic Experience</h3>
+                <div class="academic_body">
+                    <p class="academic_p">Mid Michigan College<br>Associate of Applied Science<br>IT Infrastructure & Cybersecurity<br>January 2025 - Present</p>
+                </div>
+            </section>
 
-                <h2 class="home_main_professional">Professional</h2>
-                <section class="professional_experience">
-                    <h3>Professional Experience</h3>
-                </section>
+            <!-- professional header -->
+            <h2 id="professional_h2">Professional Experience</h2>
+            <!-- professional body -->
+            <section class="professional">
+                <h3 class="professional_h3">Professional Experience</h3>
+                <div class="professional_body">
+                    <p class="professional_p">Spark Delivery<br>Delivery Driver<br>May 2023 - Present</p>
+                </div>
+            </section>
 
-                <h2 class="home_main_certifications">Certifications</h2>
-                <section class="certifications">
-                    <h3>Certifications</h3>
-                </section>
+            <!-- certifications header -->
+            <h2 id="certifications_h2">Certifications</h2>
+            <!-- certifications body -->
+            <section class="certifications">
+                <h3 class="certifications_h3">Certifications</h3>
+                <div class="certifications_body">
+                    <p class="certifications_p">CompTIA Network+<br>N10-009<br>Earned October 2026<br>Valid through October 2029</p>
+                </div>
             </section>
         </main>
 
+        <!-- site-wide uniform footer section containing feedback form and a contact button linked to domain email (code functions properly, but email for this domain is pending) -->
         <footer id="footer_container">
-            <div class="footer_contact"><a href="mailto:contact@joshuawynn.dev">Contact</a></div>
+            <!-- footer contact button -->
+            <div class="footer_contact"><a href="mailto:jwynnmi@gmail.com">Contact</a></div>
+            <!-- footer feedback form -->
             <div class="comment_form_container">
-                <p id="response"></p>
+                <p id="response" role="status"></p>
                 <form id="comment">
-                    <label for="comment_form">Feedback: </label>
-                    <input type="text" name="comment" id="comment_form" placeholder="Type comment here..."/>
-                    <input type="submit" name="submit" id="submit_button"/>
+                    <label for="comment_form">Feedback: (required)</label>
+                    <input type="text" name="comment" id="comment_form" required placeholder="Type comment here...">
+                    <input type="submit" name="submit" id="submit_button" value="Submit Feedback">
                 </form>
             </div>
         </footer>
